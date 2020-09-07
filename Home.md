@@ -154,12 +154,12 @@ WEB-приложение может запустить анимацию, для 
 ```json
 {
     "id" : "id_of_product_01",
-    "title.UA" : "Сочевичний суп пюре",
-    "title.EN" : "Lentil puree soup",
-    "image" : "data:image/png;base64,iVBORw0K...",
+    "title_UA" : "Сочевичний суп пюре",
+    "title_EN" : "Lentil puree soup",
+    "images" : ["data:image/png;base64,iVBORw0K..."],
     "price" : 30,
-    "description.UA" : "# Склад\n* 83% сочевица....",
-    "description.EN" : "....",
+    "description_UA" : "# Склад\n* 83% сочевица....",
+    "description_EN" : "....",
     "cook_attributes" : {}
 }
 ```
